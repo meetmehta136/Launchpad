@@ -1,0 +1,600 @@
+/* Enhanced animations for Launchpad */
+
+/* Floating animation for background elements */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 1s ease-out;
+}
+
+/* Slide up animation */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-slide-up {
+    animation: slideUp 0.8s ease-out;
+}
+
+/* Pulse animation with custom colors */
+@keyframes pulse-custom {
+    0%, 100% {
+        opacity: 0.4;
+    }
+    50% {
+        opacity: 0.8;
+    }
+}
+
+.animate-pulse-custom {
+    animation: pulse-custom 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Skill match bar animation */
+@keyframes skillBarFill {
+    from {
+        width: 0%;
+    }
+    to {
+        width: var(--skill-percentage);
+    }
+}
+
+.animate-skill-fill {
+    animation: skillBarFill 1.5s ease-out forwards;
+}
+
+/* Chatbot button bounce */
+@keyframes bounce-subtle {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+.animate-bounce-subtle {
+    animation: bounce-subtle 2s infinite;
+}
+
+/* Gradient text shimmer */
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+.animate-shimmer {
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+    background-size: 200% 100%;
+    animation: shimmer 2s infinite;
+}
+
+/* Card hover lift effect */
+@keyframes cardLift {
+    from {
+        transform: translateY(0) scale(1);
+    }
+    to {
+        transform: translateY(-8px) scale(1.02);
+    }
+}
+
+.animate-card-lift:hover {
+    animation: cardLift 0.3s ease-out forwards;
+}
+
+/* Typing indicator animation */
+@keyframes typing {
+    0%, 60%, 100% {
+        transform: translateY(0);
+    }
+    30% {
+        transform: translateY(-10px);
+    }
+}
+
+.animate-typing {
+    animation: typing 1.4s ease-in-out infinite;
+}
+
+/* Enhanced button hover effects */
+@keyframes buttonGlow {
+    from {
+        box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
+    }
+    to {
+        box-shadow: 0 0 30px rgba(99, 102, 241, 0.6);
+    }
+}
+
+.animate-button-glow:hover {
+    animation: buttonGlow 0.3s ease-out forwards;
+}
+
+/* Job card specific animations */
+@keyframes jobCardSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(50px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.animate-job-card {
+    animation: jobCardSlideIn 0.6s ease-out forwards;
+}
+
+/* Trending badge animation */
+@keyframes trendingPulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
+}
+
+.animate-trending {
+    animation: trendingPulse 2s ease-in-out infinite;
+}
+
+/* Bookmark animation */
+@keyframes bookmarkPop {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.animate-bookmark-pop {
+    animation: bookmarkPop 0.3s ease-out;
+}
+
+/* Chat message slide animations */
+@keyframes messageSlideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.animate-message-in {
+    animation: messageSlideIn 0.4s ease-out;
+}
+
+/* Notification dot pulse */
+@keyframes notificationPulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 0.7;
+    }
+}
+
+.animate-notification {
+    animation: notificationPulse 1.5s ease-in-out infinite;
+}
+
+/* Enhanced gradient animations */
+@keyframes gradientShift {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+.animate-gradient {
+    background-size: 200% 200%;
+    animation: gradientShift 3s ease infinite;
+}
+
+/* Loading skeleton animation */
+@keyframes skeletonLoading {
+    0% {
+        background-position: -200px 0;
+    }
+    100% {
+        background-position: calc(200px + 100%) 0;
+    }
+}
+
+.animate-skeleton {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200px 100%;
+    animation: skeletonLoading 1.5s infinite;
+}
+
+/* Success animation for job applications */
+@keyframes successCheck {
+    0% {
+        transform: scale(0) rotate(0deg);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.2) rotate(180deg);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1) rotate(360deg);
+        opacity: 1;
+    }
+}
+
+.animate-success-check {
+    animation: successCheck 0.6s ease-out;
+}
+
+/* Hover scale animation for interactive elements */
+@keyframes hoverScale {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.05);
+    }
+}
+
+.animate-hover-scale:hover {
+    animation: hoverScale 0.2s ease-out forwards;
+}
+
+/* Stagger animation for job listings */
+@keyframes staggerIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-stagger {
+    animation: staggerIn 0.5s ease-out forwards;
+}
+
+/* Enhanced shadow animation */
+@keyframes shadowGrow {
+    from {
+        box-shadow: 0 4px 20px rgba(99, 102, 241, 0.1);
+    }
+    to {
+        box-shadow: 0 20px 40px rgba(99, 102, 241, 0.2);
+    }
+}
+
+.animate-shadow-grow:hover {
+    animation: shadowGrow 0.3s ease-out forwards;
+}
+
+/* Chatbot window slide animation */
+@keyframes chatbotSlide {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.animate-chatbot-slide {
+    animation: chatbotSlide 0.3s ease-out forwards;
+}
+
+/* Enhanced button press animation */
+@keyframes buttonPress {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(0.95);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.animate-button-press:active {
+    animation: buttonPress 0.1s ease-out;
+}
+
+/* Skill match percentage animation */
+@keyframes percentageCount {
+    from {
+        width: 0%;
+    }
+    to {
+        width: var(--target-percentage);
+    }
+}
+
+.animate-percentage {
+    animation: percentageCount 2s ease-out forwards;
+}
+
+/* Modern card flip animation */
+@keyframes cardFlip {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(180deg);
+    }
+}
+
+.animate-card-flip:hover {
+    animation: cardFlip 0.6s ease-in-out;
+}
+
+/* Enhanced loading spinner */
+@keyframes spin-custom {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-spin-custom {
+    animation: spin-custom 1s linear infinite;
+}
+
+/* Text reveal animation */
+@keyframes textReveal {
+    from {
+        width: 0;
+        opacity: 0;
+    }
+    to {
+        width: 100%;
+        opacity: 1;
+    }
+}
+
+.animate-text-reveal {
+    animation: textReveal 1s ease-out forwards;
+}
+
+/* Enhanced focus ring animation */
+@keyframes focusRing {
+    from {
+        box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.4);
+    }
+    to {
+        box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+    }
+}
+
+.animate-focus-ring:focus {
+    animation: focusRing 0.3s ease-out forwards;
+}
+
+/* Modern tooltip animation */
+@keyframes tooltipSlide {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-tooltip {
+    animation: tooltipSlide 0.2s ease-out;
+}
+
+/* Enhanced modal backdrop animation */
+@keyframes backdropFade {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.animate-backdrop {
+    animation: backdropFade 0.3s ease-out;
+}
+
+/* Job application progress animation */
+@keyframes progressFill {
+    from {
+        width: 0%;
+    }
+    to {
+        width: var(--progress-value);
+    }
+}
+
+.animate-progress {
+    animation: progressFill 1s ease-out forwards;
+}
+
+/* Enhanced notification slide */
+@keyframes notificationSlide {
+    from {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.animate-notification-slide {
+    animation: notificationSlide 0.3s ease-out;
+}
+
+/* Modern badge animation */
+@keyframes badgeBounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-3px);
+    }
+    60% {
+        transform: translateY(-1px);
+    }
+}
+
+.animate-badge-bounce {
+    animation: badgeBounce 1s infinite;
+}
+
+/* Chat typing dots animation */
+@keyframes typingDots {
+    0%, 20% {
+        transform: translateY(0);
+    }
+    10% {
+        transform: translateY(-5px);
+    }
+}
+
+.animate-typing-dot-1 {
+    animation: typingDots 1.4s infinite;
+}
+
+.animate-typing-dot-2 {
+    animation: typingDots 1.4s infinite;
+    animation-delay: 0.2s;
+}
+
+.animate-typing-dot-3 {
+    animation: typingDots 1.4s infinite;
+    animation-delay: 0.4s;
+}
+
+/* Enhanced scrollbar styling */
+.scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+    background: rgba(99, 102, 241, 0.1);
+    border-radius: 3px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #6366f1, #8b5cf6);
+    border-radius: 3px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(to bottom, #8b5cf6, #ec4899);
+}
+
+/* Responsive animation adjustments */
+@media (max-width: 768px) {
+    .animate-float {
+        animation-duration: 4s;
+    }
+
+    .animate-slide-up {
+        animation-duration: 0.6s;
+    }
+
+    .animate-job-card {
+        animation-duration: 0.4s;
+    }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .animate-float,
+    .animate-fade-in,
+    .animate-slide-up,
+    .animate-shimmer,
+    .animate-card-lift,
+    .animate-job-card,
+    .animate-trending,
+    .animate-bookmark-pop,
+    .animate-message-in,
+    .animate-notification,
+    .animate-gradient,
+    .animate-success-check,
+    .animate-hover-scale,
+    .animate-stagger,
+    .animate-shadow-grow,
+    .animate-chatbot-slide,
+    .animate-button-press,
+    .animate-percentage,
+    .animate-card-flip,
+    .animate-spin-custom,
+    .animate-text-reveal,
+    .animate-focus-ring,
+    .animate-tooltip,
+    .animate-backdrop,
+    .animate-progress,
+    .animate-notification-slide,
+    .animate-badge-bounce,
+    .animate-typing-dot-1,
+    .animate-typing-dot-2,
+    .animate-typing-dot-3 {
+        animation: none;
+    }
+}

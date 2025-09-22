@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 100% 98%;
+    --foreground: 240 10% 4%;
+
+    --card: 220 50% 98%;
+    --card-foreground: 240 10% 4%;
+
+    --popover: 220 50% 98%;
+    --popover-foreground: 240 10% 4%;
+
+    --primary: 240 100% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 260 100% 70%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 30% 92%;
+    --muted-foreground: 240 5% 45%;
+
+    --accent: 320 100% 75%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 88%;
+    --input: 220 20% 88%;
+    --ring: 240 100% 65%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 240 10% 4%;
+    --foreground: 0 0% 100%;
+
+    --card: 240 10% 8%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 240 10% 8%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 240 100% 65%;
+    --primary-foreground: 240 10% 4%;
+
+    --secondary: 260 100% 70%;
+    --secondary-foreground: 240 10% 4%;
+
+    --muted: 240 10% 15%;
+    --muted-foreground: 240 5% 65%;
+
+    --accent: 320 100% 75%;
+    --accent-foreground: 240 10% 4%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 10% 15%;
+    --input: 240 10% 15%;
+    --ring: 240 100% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-gradient-to-br from-[#6366f1]/20 via-[#8b5cf6]/20 to-[#ec4899]/20 text-foreground;
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .launchpad-gradient {
+    @apply bg-gradient-to-r from-[#6366f1] via-[#8b5cf6] to-[#ec4899];
+  }
+
+  .launchpad-gradient-bg {
+    @apply bg-gradient-to-br from-[#6366f1]/15 via-[#8b5cf6]/15 to-[#ec4899]/15;
+  }
+
+  .launchpad-card {
+    @apply bg-white/95 backdrop-blur-md border border-white/30 shadow-2xl hover:shadow-3xl transition-all duration-500 hover:bg-white/100;
+  }
+
+  .launchpad-button {
+    @apply bg-gradient-to-r from-[#6366f1] to-[#8b5cf6] hover:from-[#8b5cf6] hover:to-[#ec4899] text-white font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl;
+  }
+
+  .launchpad-text-gradient {
+    @apply bg-gradient-to-r from-[#6366f1] via-[#8b5cf6] to-[#ec4899] bg-clip-text text-transparent;
+  }
+
+  .vibrant-bg {
+    @apply bg-gradient-to-br from-[#6366f1]/30 via-[#8b5cf6]/25 to-[#ec4899]/30;
+  }
+}
